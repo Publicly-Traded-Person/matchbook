@@ -1,0 +1,74 @@
+{
+  "tasks": {
+    "1": {
+      "hash": "ac6d0d118adcc347f6fc426637268449b71c3172ad3fa4d68d086830bd49545e",
+      "verdict": "pass",
+      "reason": "Every computable fact has a leg: nine sorted tables, four declines columns in order, SCHEMA_SQL length 9, exact read-back and two empty cross reads, duplicate-key throw, forget leaves the partner's row; the base 'eight' pins live in the task's own exam file."
+    },
+    "2": {
+      "hash": "06f94cb375c926f6e3d206efa183913323bee6fe633abb02cb2a589449c9ba03",
+      "verdict": "pass",
+      "reason": "M1..M5 each cited once, the pinned counts compute (13 + locked:decline = 14 legal of 7 x 10 = 70), no contradiction, and the base 9-kind/63 pins are in the file this task edits."
+    },
+    "3": {
+      "hash": "b6443ce613534edee2d31e6c7dbfcc3cf41f292ed3e0be3183fed6e9d1398839",
+      "verdict": "pass",
+      "reason": "M1..M6 each cited by exactly one leg; button set, decline row, state, proposal bounds, job set and timing, byte-exact post with mention prefix, exact button ids, the three ephemeral refusals with unchanged state, release, and copy placeholders all have a leg that would fail if false; base pins nothing opposite."
+    },
+    "4": {
+      "hash": "e3d7d9e187dd705adf00c6474975ba8f1b517030c46e7d7d69d5682217e08b83",
+      "verdict": "pass",
+      "reason": "M1 proven by the scoped order-sensitive sed-range grep, M2's absence by the empty-grep test; base lines 502-517 hold no such paragraph and no em dash."
+    },
+    "5": {
+      "hash": "a901c7652ae3ea5295c66eaafa0c44e57ca55639083553805bfdce8d108547ef",
+      "verdict": "pass",
+      "reason": "M1 by before/after pids and err-log counts, M2 by the operator seeing the button on a new locked post, M3 by the runbook grep prover; base pins nothing opposite."
+    }
+  },
+  "tally": {
+    "dispatched": 5,
+    "rejected": 0,
+    "rounds": 1,
+    "base": "1b31dc872aaf817b4d62c1ea4677be37d9944d56"
+  },
+  "authoring": {
+    "minutes": 32,
+    "probes": 14,
+    "routing": {
+      "branch": "risk",
+      "lane": "inline"
+    },
+    "questions": [
+      {
+        "question": "Claim and summary",
+        "options": [
+          "Confirm as written",
+          "Confirm, but the button lives on a slash command too"
+        ],
+        "recommended": "Confirm as written",
+        "picked": "Confirm as written"
+      },
+      {
+        "question": "Execute",
+        "options": [
+          "Ultrapowers",
+          "Inline",
+          "Subagent-driven"
+        ],
+        "recommended": "Ultrapowers",
+        "picked": "Ultrapowers"
+      },
+      {
+        "question": "Lane after fleet refusal",
+        "options": [
+          "Inline now",
+          "Rewrite for the fleet",
+          "Stop here"
+        ],
+        "recommended": "Inline now",
+        "picked": "Inline now"
+      }
+    ]
+  }
+}
